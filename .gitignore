@@ -1,0 +1,17 @@
+IELTS_Studio_Backup_*.json
+user_backup.json
+backups/
+data/tts_cache/
+data/Excel_to_JSON/
+data/Excel_to_JSON_Kit.zip
+convert.py
+migrate_backend_data.py
+import_templates.json
+requirements.txt
+start_windows.bat
+*.bat
+__pycache__/
+*.pyc
+README.md
+.DS_Store
+Thumbs.db

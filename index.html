@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="zh-CN">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>My IELTS Speaking Studio Ultimate</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+    <aside class="sidebar" id="sidebar">
+        <div class="brand">
+            <div class="logo">鬆一</div>
+            <b>ETHAN CHEN</b>
+            <small>MY IELTS SPEAKING STUDIO</small>
+        </div>
+
+        <!-- 折叠按钮 -->
+        <button class="sidebar-toggle" id="sidebarToggle" onclick="toggleSidebar()"
+            title="折叠 / 展开侧边栏 (Ctrl+B)">☰</button>
+
+        <nav id="nav">
+            <button class="active" data-view="dashboard" title="总览 Dashboard">
+                <span class="nav-icon">📊</span><span class="nav-text">总览 Dashboard</span>
+            </button>
+            <button data-view="part1" title="Part 1 题库">
+                <span class="nav-icon">📝</span><span class="nav-text">Part 1 题库</span>
+            </button>
+            <button data-view="part2" title="Part 2 + Part 3">
+                <span class="nav-icon">🎤</span><span class="nav-text">Part 2 + Part 3</span>
+            </button>
+            <button data-view="predictions" title="预测专项">
+                <span class="nav-icon">🎯</span><span class="nav-text">预测专项</span>
+            </button>
+            <button data-view="exams" title="真实考试">
+                <span class="nav-icon">📋</span><span class="nav-text">真实考试</span>
+            </button>
+            <button data-view="stats" title="学习统计">
+                <span class="nav-icon">📈</span><span class="nav-text">学习统计</span>
+            </button>
+            <button data-view="settings" title="语音与数据设置">
+                <span class="nav-icon">⚙️</span><span class="nav-text">语音与数据设置</span>
+            </button>
+        </nav>
+
+        <div class="side-foot">
+            LOCAL FIRST · PRIVATE<br>
+            <span style="font-size:9px;letter-spacing:1.2px;opacity:.75">
+                EST. 2026 · 12 · 22 &nbsp;·&nbsp; v1.0
+            </span>
+        </div>
+    </aside>
+
+    <main>
+        <header>
+            <div>
+                <div class="eyebrow">PERSONAL LEARNING SYSTEM &nbsp;·&nbsp; TARGET 7.5</div>
+                <h1 id="pageTitle">学习总览</h1>
+            </div>
+            <div class="header-actions">
+                <span class="status"><i></i> 本地数据已连接</span>
+                <button class="ghost" id="backupBtn">立即备份</button>
+            </div>
+        </header>
+        <section id="app" class="content">
+            <div class="loading">正在读取本地学习数据…</div>
+        </section>
+    </main>
+
+    <div id="toast" class="toast"></div>
+    <script src="data/part1.js"></script>
+    <script src="data/categories.js"></script>
+    <script src="data/materials.js"></script>
+    <script src="data/mapping.js"></script>
+    <script src="js/storage.js"></script>
+    <script src="js/speech.js"></script>
+    <script src="js/render.js"></script>
+    <script src="js/app.js"></script>
+</body>
+
+</html>
